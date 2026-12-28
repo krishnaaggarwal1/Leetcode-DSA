@@ -4,12 +4,16 @@ public:
         if(s.length()!=t.length()){
             return false;
         }
-        unordered_map<char,int> countS;
-        unordered_map<char,int> countT;
+        int counts[26]={0};
         for(int i=0;i<s.length();i++){
-            countS[s[i]]++;
-            countT[t[i]]++;
+            counts[s[i]-'a']++;
+            counts[t[i]-'a']--;
         }
-        return countS==countT;
+        for(int count:counts){
+            if(count!=0){
+                return false;
+            }
+        }
+        return true;
     }
 };
