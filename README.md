@@ -11,6 +11,7 @@ Leetcode and other practice questions
 | [0075-sort-colors](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -20,6 +21,7 @@ Leetcode and other practice questions
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
