@@ -80,6 +80,7 @@ Leetcode and other practice questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Pigeonhole Principle
@@ -110,4 +111,8 @@ Leetcode and other practice questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
