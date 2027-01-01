@@ -8,6 +8,7 @@ Leetcode and other practice questions
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0217-contains-duplicate/) | Easy |
@@ -79,6 +80,7 @@ Leetcode and other practice questions
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/krishnaaggarwal1/Leetcode-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
